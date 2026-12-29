@@ -1,0 +1,14 @@
+
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "A simple Dockerized Task Manager application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.0"
+  }
+}
+
