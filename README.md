@@ -91,12 +91,6 @@ docker compose down
 
 > **Note:** Do not use `docker compose down -v` if you want to preserve the database volume.
 
-## Docker Hub
-
-Docker Hub Repository:
-
-
-
 ## Screenshots
 
 The `screenshots` directory contains evidence of:
